@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ablacığım 🥺</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fdf8f4;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    border: 1px solid #f0e8df;
+    padding: 3rem 2.5rem;
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 40px rgba(180,140,100,0.08);
+  }
+
+  .emoji-big {
+    font-size: 64px;
+    margin-bottom: 1.2rem;
+    display: block;
+    animation: wobble 2.5s ease-in-out infinite;
+  }
+
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c1a0e;
+    margin-bottom: 0.4rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    color: #a08060;
+    margin-bottom: 2rem;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .reasons {
+    background: #fdf4ec;
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    margin: 1.5rem 0;
+    text-align: left;
+    border: 1px solid #f5e6d5;
+  }
+
+  .reasons-title {
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #c4936a;
+    margin-bottom: 1rem;
+  }
+
+  .reason {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 0.8rem;
+    font-size: 0.93rem;
+    color: #3d2810;
+    line-height: 1.5;
+  }
+
+  .reason:last-child { margin-bottom: 0; }
+
+  .reason-icon {
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e8d5c0, transparent);
+    margin: 1.8rem 0;
+  }
+
+  .iban-box {
+    background: #2c1a0e;
+    border-radius: 12px;
+    padding: 1.2rem 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .iban-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #c4936a;
+    margin-bottom: 0.4rem;
+  }
+
+  .iban-number {
+    font-family: 'DM Sans', monospace;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fdf8f4;
+    letter-spacing: 0.08em;
+  }
+
+  .iban-placeholder {
+    font-size: 0.85rem;
+    color: #7a6050;
+    font-style: italic;
+    margin-top: 0.2rem;
+  }
+
+  .cta-text {
+    font-size: 1.1rem;
+    color: #2c1a0e;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .cta-sub {
+    font-size: 0.85rem;
+    color: #a08060;
+  }
+
+  .footer-note {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: #c4b0a0;
+    font-style: italic;
+  }
+
+  .heart-row {
+    font-size: 1rem;
+    color: #e8927a;
+    margin-top: 0.6rem;
+    letter-spacing: 4px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #fdf4ec;
+    border: 1px solid #f0dcc8;
+    border-radius: 20px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.78rem;
+    color: #c4936a;
+    font-weight: 500;
+    margin-bottom: 1.2rem;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="emoji-big">🥺</span>
+    <div class="badge">Gizli Ama Resmi Başvuru Belgesi™</div>
+    <h1>Ablacığım,</h1>
+    <p class="subtitle">sana çok önemli bir şey sormam lazım.</p>
+
+    <div class="reasons">
+      <div class="reasons-title">Neden paraya ihtiyacım var? (tamamen meşru sebepler)</div>
+      <div class="reason">
+        <span class="reason-icon">🍕</span>
+        <span>Yemek yiyorum. Yani, yiyorum ama bitmek bilmiyor. Bu benim suçum değil.</span>
+      </div>
+      <div class="reason">
+        <span class="reason-icon">🌍</span>
+        <span>Ekonomi gidiyor, biliyorsun. Ben de gidiyorum onunla beraber.</span>
+      </div>
+      <div class="reason">
+        <span class="reason-icon">💸</span>
+        <span>Aylık giderlerim var. Ne gideri olduğunu bilmiyorum ama var işte.</span>
+      </div>
+      <div class="reason">
+        <span class="reason-icon">🧠</span>
+        <span>Senden para isteyecek kadar akıllıyım. Bu zeka takdir edilmeli.</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="iban-box">
+      <div class="iban-label">IBAN Numaramı Biliyorsun</div>
+      <div class="iban-number">TR__ ____ ____ ____ ____ ____ __</div>
+      <div class="iban-placeholder">(zaten sende var, benden daha iyi biliyorsun)</div>
+    </div>
+
+    <p class="cta-text">Ne kadar gönderirsen o kadar severim seni 💛</p>
+    <p class="cta-sub">ama zaten sonsuza kadar seviyorum, bu ayrı.</p>
+
+    <p class="footer-note">Bu site tamamen gönüllülük esasına dayalıdır.<br>Ama vicdanın sizi yönlendireceğine eminim.</p>
+    <div class="heart-row">♡ ♡ ♡</div>
+  </div>
+</body>
+</html>
